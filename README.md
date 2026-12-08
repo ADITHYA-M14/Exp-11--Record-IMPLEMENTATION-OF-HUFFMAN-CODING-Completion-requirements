@@ -1,6 +1,6 @@
 # Huffman-Coding
-# NAME : MIDHUN S
-# REG NO : 212224230158
+# NAME : ADITHYA M
+# REG NO : 212224230008
 ## Aim
 To implement Huffman coding to compress the data using Python.
 
@@ -86,7 +86,7 @@ for (char, frequency) in freq:
 
 ### Print the characters and its huffmancode
 
-<img width="270" height="207" alt="image" src="https://github.com/user-attachments/assets/c6224acd-0d94-49f2-a83d-e1db87a6e8fe" />
+<img width="287" height="212" alt="image" src="https://github.com/user-attachments/assets/35bc0222-bb75-4178-9f40-1bc3c46adf08" />
 
 
 
